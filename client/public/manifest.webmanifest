@@ -1,0 +1,16 @@
+{
+  "name": "SafeRoute — Smart Emergency Navigation & Community Response",
+  "short_name": "SafeRoute",
+  "description": "Verified emergency alerts, support help locations, and moderated community hazard reporting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f2744",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
